@@ -4,16 +4,5 @@
 ",
   "type": "drupal-theme",
   "license": "GPL-2.0-or-later",
-  "homepage": "https://github.com/bwoods43/claro_sub",
   "minimum-stability": "dev",
-  "authors": [
-    {
-      "name": "Ben Woods (bwoods)",
-      "homepage": "https://www.drupal.org/u/bwoods",
-      "role": "Maintainer"
-    }
-  ],
-  "require": {
-    "drupal/claro": "^3.0"
-  },
 }
