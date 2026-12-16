@@ -1,0 +1,10 @@
+/* divider rule between paragraph items on the edit screen */
+.js-lpb-component.paragraph {
+	border-bottom: 10px solid #e21833;
+}
+
+/* sets height for view paragraph components on the edit screen */
+.page-node-type-page .view {
+	max-height: 500px;
+	overflow: auto;
+}
