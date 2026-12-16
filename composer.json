@@ -1,7 +1,6 @@
 {
   "name": "bwoods43/claro_sub",
-  "description": "This Drupal subtheme is based on the Claro theme.
-",
+  "description": "This Drupal subtheme is based on the Claro theme.",
   "type": "drupal-theme",
   "license": "GPL-2.0-or-later",
   "require": {
